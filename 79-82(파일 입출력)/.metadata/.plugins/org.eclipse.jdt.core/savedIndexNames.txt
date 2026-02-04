@@ -1,5 +1,0 @@
-INDEX VERSION 1.131+C:\Users\kyure\OneDrive\바탕 화면\2-1)객지설\79-82(파일 입출력)\.metadata\.plugins\org.eclipse.jdt.core
-2672922945.index
-3897991639.index
-370279868.index
-1865797976.index

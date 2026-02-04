@@ -1,6 +1,11 @@
-# Java 컴파일 파일 무시
-*.class
+# 1. 모든 걸 일단 무시 (쓰레기 폴더 포함)
+*
 
-# Eclipse 설정 파일 무시
-.settings/
-*.prefs
+# 2. 하지만 폴더 구조는 따라가야 함
+!*/
+
+# 3. 모든 폴더 안의 .java 소스 코드만 허용
+!**/*.java
+
+# 4. .gitignore 파일 자신도 포함
+!.gitignore

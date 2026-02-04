@@ -1,4 +1,0 @@
-
-class NegativeBalanceException extends Exception {
-
-}
