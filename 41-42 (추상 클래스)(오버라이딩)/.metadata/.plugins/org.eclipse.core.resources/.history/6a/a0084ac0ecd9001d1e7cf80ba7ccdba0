@@ -1,0 +1,12 @@
+
+public class Rectangle extends Shape {
+	public int length;
+	public double width;
+	
+	public double calcArea() {
+		
+	}
+	public String toString() {
+		
+	}
+}

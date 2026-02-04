@@ -1,0 +1,20 @@
+import java.util.Scanner;
+public class Practice_63 {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.print("MyBox에 저장할 내용을 입력하세요: ");
+		String str = sc.next();
+	
+		MyBox<String> a1 = new MyBox<String>(str);
+		System.out.println("MyBox에 저장된 내용: " + a1.get());
+		
+		
+
+		System.out.print("MyBox에 저장할 내용을 입력하세요: ");
+		int num = sc.nextInt();
+		MyBox<Integer> a2 = new MyBox<Integer>(num);
+	}
+
+}

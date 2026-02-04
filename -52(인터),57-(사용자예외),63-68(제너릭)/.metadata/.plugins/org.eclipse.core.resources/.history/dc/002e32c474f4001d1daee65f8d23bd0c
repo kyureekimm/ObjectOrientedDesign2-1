@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class Practice_66 {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		String[] sArray = {"하나", "두울", "세엣"};
+		Integer[] iArray = {10, 20, 30, 40};
+		
+		MyArray.displayArray(sArray);
+
+		sc.close();
+	}
+
+}

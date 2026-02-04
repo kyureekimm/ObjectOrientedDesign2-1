@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class Practice_64 {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		String str1;
+		str1 = sc.next();
+		MyPair<String> a1 = new MyPair<String>(str1);
+		
+		String str2;
+		str2 = sc.next();
+		
+	
+		System.out.println(toString());
+	}
+
+}

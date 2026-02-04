@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class Practice_78 {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("입력을 원하는 영화의 편수를 입력하세요: ");
+		int num = sc.nextInt();
+		
+		for (int i = 0; i < num; i++) {
+			System.out.print(i+1 + "번 영화정보를 입력하세요: ");
+		}
+
+	}
+
+}

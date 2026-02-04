@@ -1,0 +1,5 @@
+INDEX VERSION 1.131+C:\Users\kyure\OneDrive\바탕 화면\2-1)객지설\22-23 (2차원 배열)\.metadata\.plugins\org.eclipse.jdt.core
+477551091.index
+2343573735.index
+1865797976.index
+4239861873.index

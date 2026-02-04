@@ -1,0 +1,20 @@
+
+public class Shape {
+	int x;
+	int y;
+	public Shape() {
+		
+	}
+	public Shape() {
+		this
+	}
+	public double calcArea() {
+		
+		return -1;
+	}
+	public String toString() {
+		String str = "";
+		
+		return str;
+	}
+}

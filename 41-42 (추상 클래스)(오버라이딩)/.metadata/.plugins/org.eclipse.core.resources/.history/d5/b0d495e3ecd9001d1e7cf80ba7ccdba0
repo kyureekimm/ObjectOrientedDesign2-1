@@ -1,0 +1,13 @@
+
+public class Triangle extends Shape{
+	double base;
+	double height;
+	
+	public double calcArea() {
+		
+	}
+	
+	public String toString() {
+		
+	}
+}

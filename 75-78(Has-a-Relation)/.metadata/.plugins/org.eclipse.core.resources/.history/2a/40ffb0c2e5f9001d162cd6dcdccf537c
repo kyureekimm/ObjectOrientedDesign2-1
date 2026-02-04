@@ -1,0 +1,31 @@
+
+public class Circle{
+	private Point center;
+	private int radius;
+	
+	public Circle() {
+		center = new Point();
+		radius = 0;
+	}
+	public Circle(int x, int y, int radius) {
+		center = new Point();
+		center.x = x;
+		center.y = y;
+		this.radius = radius;
+	}
+	public void setCenter(Point center) {
+	      this.center = center;
+	}
+
+    public Point getCenter() {
+	      return center;
+    }  
+	
+	public void setRadius(int radius) {this.radius = radius;}
+	public int getRadius() {return radius;}
+	
+	public String toString() {
+		return (center.toString() + "\n반지름: " + radius);
+		
+	}
+}

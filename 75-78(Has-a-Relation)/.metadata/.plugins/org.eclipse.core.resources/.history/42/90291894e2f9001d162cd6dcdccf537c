@@ -1,0 +1,24 @@
+import java.util.Scanner;
+public class Practice_75 {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("첫번쨰 원 c1의 정보입니다.");
+		Circle c1 = new Circle();
+		System.out.println(c1.toString());
+		
+		System.out.println("두번쨰 원 cㅈ의 정보를 입력 받습니다.");
+		System.out.print("중심좌표의 X값을 입력하세요: ");
+		int x = sc.nextInt();
+		System.out.print("중심좌표의 Y값을 입력하세요: ");
+		int y = sc.nextInt();
+		System.out.print("반지름 값을 입력하세요: ");
+		int radius = sc.nextInt();
+		
+		Circle c2 = new Circle(x, y, radius);
+
+		sc.close();
+	}
+
+}

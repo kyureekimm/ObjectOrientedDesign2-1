@@ -1,0 +1,29 @@
+
+public class Practice_76 {
+
+	public static void main(String[] args) {
+		System.out.println("첫 번쨰 영화의 정보입니다.");
+		Movie m1 = new Movie();
+		System.out.println(m1.toString());
+		System.out.println();
+		
+		System.out.println("두 번쨰 영화의 정보입니다.");
+		Date d = new Date();
+		d.setYear(2010);
+		d.setMonth(7);
+		d.setDay(25);
+		Movie m2 = new Movie("인셉션", "놀럼", d);
+		System.out.println(m2.toString());
+		System.out.println();
+		
+		System.out.println("세 번쨰 영화의 정보입니다.");
+		Movie m3 = new Movie("러브 액추얼리", "리처드 커티스");
+		Date dTmp = m3.getViewDay();
+		dTmp.setYear(2021);
+		dTmp.setMonth(3);
+		dTmp.setDay(29);
+		m3.setViewDay(dTmp);
+		System.out.println(m3.toString());
+	}
+
+}

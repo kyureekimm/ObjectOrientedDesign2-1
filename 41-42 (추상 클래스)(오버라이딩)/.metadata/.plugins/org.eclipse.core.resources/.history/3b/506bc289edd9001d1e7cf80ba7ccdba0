@@ -1,0 +1,22 @@
+
+public class Rectangle extends Shape {
+	public int length;
+	public double width;
+	
+	Rectangle() {
+		this(0, 0);
+	}
+	Rectangle(int length) {
+		this(length, 0);
+	}
+	Rectangle(int length, double width) {
+		this.length = length;
+		this.width = width;
+	}
+	public double calcArea() {
+		
+	}
+	public String toString() {
+		
+	}
+}

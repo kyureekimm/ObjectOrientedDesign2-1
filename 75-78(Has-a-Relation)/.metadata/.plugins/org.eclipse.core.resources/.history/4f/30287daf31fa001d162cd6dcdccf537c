@@ -1,0 +1,19 @@
+
+public class Movie {
+	private String title;
+	private String director;
+	private Date viewDay;
+	
+	public void setTitle(String title) {this.title = title;}
+	public String getTitle() {return title;}
+	
+	public void setDirector(String director) {this.director = director;}
+	public String getDirector() {return director;}
+	
+	public void setViewDay(Date viewDay) {this.viewDay = viewDay;}
+	public Date getViewDay() {return viewDay;}
+	
+	public Movie() {
+		this.title
+	}
+}

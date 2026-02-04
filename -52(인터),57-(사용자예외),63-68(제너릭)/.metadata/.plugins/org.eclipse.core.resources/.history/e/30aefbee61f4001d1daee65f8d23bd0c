@@ -1,0 +1,5 @@
+package practice_60;
+
+public class InvalidInputException {
+
+}

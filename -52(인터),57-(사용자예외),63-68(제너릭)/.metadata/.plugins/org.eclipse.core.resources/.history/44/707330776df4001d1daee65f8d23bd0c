@@ -1,0 +1,8 @@
+
+public class MyPair<T> {
+	private T first, second;
+	
+	public MyPair() {
+		
+	}
+}

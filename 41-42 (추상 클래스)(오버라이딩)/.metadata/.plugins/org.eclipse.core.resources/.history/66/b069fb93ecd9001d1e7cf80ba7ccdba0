@@ -1,0 +1,21 @@
+
+public class Shape {
+	int x;
+	int y;
+	Shape() {
+		
+	}
+	Shape(int x, int y) {
+		this.x = x;
+		this.y = y;
+	}
+	public double calcArea() {
+		
+		return -1;
+	}
+	public String toString() {
+		String str = "";
+		
+		return str;
+	}
+}

@@ -1,0 +1,21 @@
+//컴퓨터학과 20220746 김규리
+public class Practice_74 {
+	
+	private static Config getInput() {
+		
+	}
+	private static ArrayList<Integer> getRandomNumbers(Config c) {
+		
+	}
+	private static void printArray(ArrayList<Integer> list) {
+
+	}
+	private static booleansearchArray(ArrayList<Integer> list, Integer key) {
+		
+	}
+	public static void main(String[] args) {
+		
+
+	}
+
+}

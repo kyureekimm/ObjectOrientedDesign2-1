@@ -1,0 +1,11 @@
+
+public class Mybox {
+	private String s;
+	
+	public MyBox(String s) { 
+		this.s = s; 
+	}
+
+	void set(String s) { this.s = s; }
+	String get() { return s; }
+}

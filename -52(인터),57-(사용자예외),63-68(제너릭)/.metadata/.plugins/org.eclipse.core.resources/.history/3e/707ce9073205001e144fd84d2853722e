@@ -1,0 +1,4 @@
+@SuppressWarnings("seral")
+class NegativeBalanceException extends Exception{
+
+}

@@ -1,0 +1,6 @@
+# Java 컴파일 파일 무시
+*.class
+
+# Eclipse 설정 파일 무시
+.settings/
+*.prefs

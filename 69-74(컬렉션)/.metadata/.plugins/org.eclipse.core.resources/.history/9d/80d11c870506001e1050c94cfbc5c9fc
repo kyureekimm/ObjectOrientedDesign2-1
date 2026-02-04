@@ -1,0 +1,10 @@
+
+public class Config {
+	int size, range, key;
+	
+	public Config(int size, int range, int key) {
+		this.size = size;
+		this.range = range;
+		this.key = key;
+	}
+}

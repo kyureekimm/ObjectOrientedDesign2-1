@@ -1,0 +1,21 @@
+import java.util.Scanner;
+public class Practice_41 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner sc = new Scanner(System.in);
+		
+		Shape s = new Shape();
+		System.out.print("도형의 X좌표를 입력하세요: ");
+		s.x = sc.nextInt();
+		System.out.print("도형의 Y좌표를 입력하세요: ");
+		s.y = sc.nextInt();
+
+		Rectangle r = new Rectangle();
+		System.out.print("사각형의 X좌표를 입력하세요: ");
+		s.x = sc.nextInt();
+		System.out.print("사각형의 Y좌표를 입력하세요: ");
+		s.y = sc.nextInt();
+	}
+
+}
